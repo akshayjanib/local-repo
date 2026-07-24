@@ -1,0 +1,7 @@
+--cpu ARM7TDMI
+".\startup.o"
+".\temperature_logger.o"
+--strict --scatter ".\Temperature_Logger.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Temperature_Logger.map" -o .\Temperature_Logger.axf

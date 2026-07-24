@@ -1,0 +1,4 @@
+Dependencies for Project 'Temperature_Logger', Target 'Target 1': (DO NOT MODIFY !)
+F (.\Startup.s)(0x532C14EA)(--cpu ARM7TDMI --pd "__EVAL SETA 1" -g --apcs=interwork -I "E:\Training at Bitsilica\ARM\RV31\INC"-I "E:\Training at Bitsilica\ARM\CMSIS\Include"-I "E:\Training at Bitsilica\ARM\Inc\Philips"--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (.\Temperature_Logger.c)(0x6A34EA06)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I "E:\Training at Bitsilica\ARM\RV31\INC"-I "E:\Training at Bitsilica\ARM\CMSIS\Include"-I "E:\Training at Bitsilica\ARM\Inc\Philips"-o .\temperature_logger.o --omf_browse .\temperature_logger.crf --depend .\temperature_logger.d)
+I (E:\Training at Bitsilica\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)

@@ -1,0 +1,5 @@
+Dependencies for Project 'Serial_based', Target 'Target 1': (DO NOT MODIFY !)
+F (.\Startup.s)(0x532C14EA)(--cpu ARM7TDMI --pd "__EVAL SETA 1" -g --apcs=interwork -I "E:\Training at Bitsilica\ARM\RV31\INC"-I "E:\Training at Bitsilica\ARM\CMSIS\Include"-I "E:\Training at Bitsilica\ARM\Inc\Philips"--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (.\uart_serial.c)(0x6A327A24)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I "E:\Training at Bitsilica\ARM\RV31\INC"-I "E:\Training at Bitsilica\ARM\CMSIS\Include"-I "E:\Training at Bitsilica\ARM\Inc\Philips"-o .\uart_serial.o --omf_browse .\uart_serial.crf --depend .\uart_serial.d)
+I (E:\Training at Bitsilica\ARM\Inc\Philips\LPC214x.h)(0x532C1500)
+I (E:\Training at Bitsilica\ARM\ARMCC\include\string.h)(0x51C7E87C)

@@ -1,0 +1,10 @@
+17:55:21 **** Incremental Build of configuration Debug for project 05_HAL_SPI_test ****
+make -j8 all 
+arm-none-eabi-size  05_HAL_SPI_test.elf 
+   text	   data	    bss	    dec	    hex	filename
+  19600	     96	   2240	  21936	   55b0	05_HAL_SPI_test.elf
+Finished building: default.size.stdout
+ 
+
+17:55:22 Build Finished. 0 errors, 0 warnings. (took 1s.45ms)
+

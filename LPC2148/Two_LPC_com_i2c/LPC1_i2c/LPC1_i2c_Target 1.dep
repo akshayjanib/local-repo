@@ -1,0 +1,4 @@
+Dependencies for Project 'LPC1_i2c', Target 'Target 1': (DO NOT MODIFY !)
+F (.\Startup.s)(0x532C14EA)(--cpu ARM7TDMI --pd "__EVAL SETA 1" -g --apcs=interwork -I "E:\Training at Bitsilica\ARM\RV31\INC"-I "E:\Training at Bitsilica\ARM\CMSIS\Include"-I "E:\Training at Bitsilica\ARM\Inc\Philips"--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (.\LPC_i2c.c)(0x6A38C170)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I "E:\Training at Bitsilica\ARM\RV31\INC"-I "E:\Training at Bitsilica\ARM\CMSIS\Include"-I "E:\Training at Bitsilica\ARM\Inc\Philips"-o .\lpc_i2c.o --omf_browse .\lpc_i2c.crf --depend .\lpc_i2c.d)
+I (E:\Training at Bitsilica\ARM\Inc\Philips\LPC213x.h)(0x532C1500)

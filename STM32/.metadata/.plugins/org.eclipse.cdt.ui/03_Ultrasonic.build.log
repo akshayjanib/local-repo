@@ -1,0 +1,10 @@
+15:51:19 **** Incremental Build of configuration Debug for project 03_Ultrasonic ****
+make -j8 all 
+arm-none-eabi-size  03_Ultrasonic.elf 
+   text	   data	    bss	    dec	    hex	filename
+  30308	    468	   2180	  32956	   80bc	03_Ultrasonic.elf
+Finished building: default.size.stdout
+ 
+
+15:51:19 Build Finished. 0 errors, 0 warnings. (took 514ms)
+

@@ -1,0 +1,9 @@
+../Core/Src/w25q32.c:10:6:W25_Select	1
+../Core/Src/w25q32.c:15:6:W25_Unselect	1
+../Core/Src/w25q32.c:20:6:W25_WriteEnable	1
+../Core/Src/w25q32.c:31:9:W25_ReadStatus	1
+../Core/Src/w25q32.c:47:6:W25_WaitBusy	2
+../Core/Src/w25q32.c:52:6:W25_ReadID	1
+../Core/Src/w25q32.c:65:6:W25_Read	1
+../Core/Src/w25q32.c:84:6:W25_WritePage	1
+../Core/Src/w25q32.c:107:6:W25_EraseSector	1

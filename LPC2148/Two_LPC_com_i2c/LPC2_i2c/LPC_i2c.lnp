@@ -1,0 +1,7 @@
+--cpu ARM7TDMI
+".\startup.o"
+".\lpc2_i2c.o"
+--strict --scatter ".\LPC_i2c.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\LPC_i2c.map" -o .\LPC_i2c.axf

@@ -1,0 +1,12 @@
+../Core/Src/sd_spi.c:58:13:SD_TransmitByte	16	static
+../Core/Src/sd_spi.c:62:16:SD_ReceiveByte	24	static
+../Core/Src/sd_spi.c:68:13:SD_TransmitBuffer	16	static
+../Core/Src/sd_spi.c:78:13:SD_ReceiveBuffer	32	static
+../Core/Src/sd_spi.c:92:18:SD_WaitReady	16	static
+../Core/Src/sd_spi.c:102:16:SD_SendCommand	24	static
+../Core/Src/sd_spi.c:121:9:sd_is_sdhc	4	static
+../Core/Src/sd_spi.c:126:11:SD_SPI_Init	32	static
+../Core/Src/sd_spi.c:191:11:SD_ReadBlocks	32	static
+../Core/Src/sd_spi.c:224:11:SD_ReadMultiBlocks	32	static
+../Core/Src/sd_spi.c:262:11:SD_WriteBlocks	32	static
+../Core/Src/sd_spi.c:294:11:SD_WriteMultiBlocks	32	static

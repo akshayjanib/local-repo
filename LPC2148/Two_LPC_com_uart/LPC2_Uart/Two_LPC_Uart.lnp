@@ -1,0 +1,7 @@
+--cpu ARM7TDMI
+".\startup.o"
+".\lpc2_uart.o"
+--strict --scatter ".\Two_LPC_Uart.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Two_LPC_Uart.map" -o .\Two_LPC_Uart.axf
