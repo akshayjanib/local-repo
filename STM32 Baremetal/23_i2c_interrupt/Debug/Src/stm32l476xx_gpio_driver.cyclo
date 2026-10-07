@@ -1,0 +1,11 @@
+../Src/stm32l476xx_gpio_driver.c:11:6:GPIO_PClk_Control	18
+../Src/stm32l476xx_gpio_driver.c:85:6:GPIO_Init	15
+../Src/stm32l476xx_gpio_driver.c:194:6:GPIO_Deinit	9
+../Src/stm32l476xx_gpio_driver.c:230:9:GPIO_Read_InputPin	1
+../Src/stm32l476xx_gpio_driver.c:237:10:GPIO_Read_InputPort	1
+../Src/stm32l476xx_gpio_driver.c:244:6:GPIO_Write_OutputPin	2
+../Src/stm32l476xx_gpio_driver.c:256:6:GPIO_Write_OutputPort	1
+../Src/stm32l476xx_gpio_driver.c:261:6:GPIO_TogglePin	1
+../Src/stm32l476xx_gpio_driver.c:266:6:GPIO_IRQ_ITConfig	12
+../Src/stm32l476xx_gpio_driver.c:300:6:GPIO_IRQ_Priority_Config	1
+../Src/stm32l476xx_gpio_driver.c:305:6:GPIO_IRQHandling	2

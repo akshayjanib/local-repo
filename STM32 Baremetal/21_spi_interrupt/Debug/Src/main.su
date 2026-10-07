@@ -1,0 +1,4 @@
+../Src/main.c:20:13:delay	16	static
+../Src/main.c:25:5:main	24	static
+../Src/main.c:146:6:SPI1_IRQHandler	8	static
+../Src/main.c:155:6:SPI_ApplicationEventCallback	16	static

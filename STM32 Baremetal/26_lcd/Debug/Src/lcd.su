@@ -1,0 +1,9 @@
+../Src/lcd.c:27:13:delay	16	static
+../Src/lcd.c:32:13:pulseEnable	8	static
+../Src/lcd.c:40:13:sendNibble	16	static
+../Src/lcd.c:52:6:LCD_Command	16	static
+../Src/lcd.c:62:6:LCD_Data	16	static
+../Src/lcd.c:72:6:LCD_Init	8	static
+../Src/lcd.c:108:6:LCD_String	16	static
+../Src/lcd.c:114:6:LCD_Clear	8	static
+../Src/lcd.c:119:6:LCD_SetCursor	24	static

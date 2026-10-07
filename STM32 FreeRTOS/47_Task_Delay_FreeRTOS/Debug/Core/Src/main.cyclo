@@ -1,0 +1,6 @@
+../Core/Src/main.c:65:6:LedTask	2
+../Core/Src/main.c:89:5:main	1
+../Core/Src/main.c:142:6:SystemClock_Config	4
+../Core/Src/main.c:192:13:MX_GPIO_Init	1
+../Core/Src/main.c:253:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:271:6:Error_Handler	1

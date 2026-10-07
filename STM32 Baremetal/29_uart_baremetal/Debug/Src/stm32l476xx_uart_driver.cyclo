@@ -1,0 +1,14 @@
+../Src/stm32l476xx_uart_driver.c:11:6:USART_PClk_Control	12
+../Src/stm32l476xx_uart_driver.c:61:6:USART_Init	13
+../Src/stm32l476xx_uart_driver.c:170:10:RCC_GetSYSCLKValue	5
+../Src/stm32l476xx_uart_driver.c:196:10:RCC_GetPCLK1Value	1
+../Src/stm32l476xx_uart_driver.c:224:10:RCC_GetPCLK2Value	1
+../Src/stm32l476xx_uart_driver.c:252:10:USART_GetPCLKValue	6
+../Src/stm32l476xx_uart_driver.c:269:6:USART_SetBaudRate	1
+../Src/stm32l476xx_uart_driver.c:281:6:USART_Deinit	6
+../Src/stm32l476xx_uart_driver.c:305:6:USART_IRQ_ITConfig	12
+../Src/stm32l476xx_uart_driver.c:339:6:USART_IRQ_Priority_Config	1
+../Src/stm32l476xx_uart_driver.c:344:6:USART_Peripheral_Control	2
+../Src/stm32l476xx_uart_driver.c:356:9:USART_GetFlag_Status	2
+../Src/stm32l476xx_uart_driver.c:366:6:USART_SendData	4
+../Src/stm32l476xx_uart_driver.c:381:6:USART_ReceiveData	3

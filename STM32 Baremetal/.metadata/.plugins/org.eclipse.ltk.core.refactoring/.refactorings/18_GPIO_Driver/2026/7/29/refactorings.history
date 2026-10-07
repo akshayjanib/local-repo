@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;18_GPIO_Driver/drivers/Inc/GPIO_Driver_header&apos; to &apos;GPIO_Driver_header.h&apos;" description="Rename resource &apos;GPIO_Driver_header&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="drivers/Inc/GPIO_Driver_header" name="GPIO_Driver_header.h" stamp="1784281644805" updateReferences="true"/>
+</session>

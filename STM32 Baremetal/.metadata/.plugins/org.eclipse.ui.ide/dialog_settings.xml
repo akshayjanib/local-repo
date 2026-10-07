@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="ExternalProjectImportWizard">
+		<item key="WizardProjectsImportPage.STORE_NESTED_PROJECTS" value="true"/>
+	</section>
+	<section name="SmartImportWizard">
+		<item key="SmartImportRootWizardPage.STORE_HIDE_ALREADY_OPEN" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_CLOSE_IMPORTED" value="true"/>
+		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
+		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
+		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\42_SPI_SDcard_with_Ultrasonic"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\41_External_Flash_with_Ultrasonic"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\40_Internal_Flash_with_Ultrasonic"/>
+			<item value="E:\Bitsilica\STM32\18_HAL_Ultrasonic_External_flash"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\39_ultrasonic_gpio"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\38_Timers_Baremetal"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\37_systick_timer"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\36_adc_baremetal"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\34_i2cInterrupt_Baremetal"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\33_I2c_baremetal"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\32_spiInterrupt_Baremetal"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\31_spi_baremetal"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\30_uartInterrupt"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\29_uart_baremetal"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\28_gpioInterrupt_baremetal"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\27_gpio_baremetal"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\26_lcd"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\25_uart_interrupt"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\35_UART_DMA"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\23_i2c_interrupt"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\22_i2c_driver.c"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\21_spi_interrupt"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal"/>
+			<item value="E:\Training at Bitsilica\STM32 Baremetal\20_SPI_Driver"/>
+		</list>
+		<section name="SmartImportWizard.dialogBounds">
+			<item key="DIALOG_X_ORIGIN" value="502"/>
+			<item key="DIALOG_Y_ORIGIN" value="35"/>
+			<item key="DIALOG_WIDTH" value="935"/>
+			<item key="DIALOG_HEIGHT" value="726"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+	<section name="ChooseWorkspaceDialogSettings">
+		<item key="DIALOG_X_ORIGIN" value="596"/>
+		<item key="DIALOG_Y_ORIGIN" value="269"/>
+	</section>
+</section>

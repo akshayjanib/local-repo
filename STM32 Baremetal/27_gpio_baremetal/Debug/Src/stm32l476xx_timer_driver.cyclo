@@ -1,0 +1,3 @@
+../Src/stm32l476xx_timer_driver.c:16:6:TIM2_Init_1MHz	1
+../Src/stm32l476xx_timer_driver.c:39:6:delay_us	2
+../Src/stm32l476xx_timer_driver.c:52:6:delay_ms	2

@@ -1,0 +1,10 @@
+18:00:19 **** Incremental Build of configuration Debug for project 25_uart_interrupt ****
+make -j8 all 
+arm-none-eabi-size  25_uart_interrupt.elf 
+   text	   data	    bss	    dec	    hex	filename
+   4244	     24	   1640	   5908	   1714	25_uart_interrupt.elf
+Finished building: default.size.stdout
+ 
+
+18:00:21 Build Finished. 0 errors, 0 warnings. (took 1s.432ms)
+

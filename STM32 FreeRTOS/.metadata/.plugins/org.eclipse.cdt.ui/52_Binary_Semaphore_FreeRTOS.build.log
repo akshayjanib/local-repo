@@ -1,0 +1,10 @@
+09:30:15 **** Incremental Build of configuration Debug for project 52_Binary_Semaphore_FreeRTOS ****
+make -j8 all 
+arm-none-eabi-size  52_Binary_Semaphore_FreeRTOS.elf 
+   text	   data	    bss	    dec	    hex	filename
+  26536	     16	   8192	  34744	   87b8	52_Binary_Semaphore_FreeRTOS.elf
+Finished building: default.size.stdout
+ 
+
+09:30:16 Build Finished. 0 errors, 0 warnings. (took 880ms)
+

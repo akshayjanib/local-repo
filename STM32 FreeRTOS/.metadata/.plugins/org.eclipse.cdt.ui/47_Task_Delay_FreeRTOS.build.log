@@ -1,0 +1,10 @@
+15:01:55 **** Incremental Build of configuration Debug for project 47_Task_Delay_FreeRTOS ****
+make -j8 all 
+arm-none-eabi-size  47_Task_Delay_FreeRTOS.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18864	     16	   8056	  26936	   6938	47_Task_Delay_FreeRTOS.elf
+Finished building: default.size.stdout
+ 
+
+15:01:55 Build Finished. 0 errors, 0 warnings. (took 945ms)
+

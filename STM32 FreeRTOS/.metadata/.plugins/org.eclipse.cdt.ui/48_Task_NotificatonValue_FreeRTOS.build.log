@@ -1,0 +1,10 @@
+15:55:11 **** Incremental Build of configuration Debug for project 48_Task_NotificatonValue_FreeRTOS ****
+make -j8 all 
+arm-none-eabi-size  48_Task_NotificatonValue_FreeRTOS.elf 
+   text	   data	    bss	    dec	    hex	filename
+  28744	     96	  13720	  42560	   a640	48_Task_NotificatonValue_FreeRTOS.elf
+Finished building: default.size.stdout
+ 
+
+15:55:11 Build Finished. 0 errors, 0 warnings. (took 872ms)
+

@@ -1,0 +1,11 @@
+../Src/gpio_driver.c:10:6:GPIO_PClk_Control	18
+../Src/gpio_driver.c:84:6:GPIO_Init	14
+../Src/gpio_driver.c:193:6:GPIO_Deinit	9
+../Src/gpio_driver.c:229:9:GPIO_Read_InputPin	1
+../Src/gpio_driver.c:236:10:GPIO_Read_InputPort	1
+../Src/gpio_driver.c:243:6:GPIO_Write_OutputPin	2
+../Src/gpio_driver.c:255:6:GPIO_Write_OutputPort	1
+../Src/gpio_driver.c:260:6:GPIO_TogglePin	1
+../Src/gpio_driver.c:265:6:GPIO_IRQ_ITConfig	8
+../Src/gpio_driver.c:299:6:GPIO_IRQ_Priority_Config	1
+../Src/gpio_driver.c:304:6:GPIO_IRQHandling	2

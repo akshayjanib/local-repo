@@ -1,0 +1,8 @@
+../Core/Src/main.c:69:6:ProducerTask	2
+../Core/Src/main.c:92:6:ConsumerTask	2
+../Core/Src/main.c:116:5:main	2
+../Core/Src/main.c:196:6:SystemClock_Config	4
+../Core/Src/main.c:246:13:MX_USART1_UART_Init	2
+../Core/Src/main.c:281:13:MX_GPIO_Init	1
+../Core/Src/main.c:335:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:353:6:Error_Handler	1

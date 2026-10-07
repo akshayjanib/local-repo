@@ -1,0 +1,10 @@
+17:05:55 **** Incremental Build of configuration Debug for project 24_uart_driver ****
+make -j8 all 
+arm-none-eabi-size  24_uart_driver.elf 
+   text	   data	    bss	    dec	    hex	filename
+   3484	      0	   1600	   5084	   13dc	24_uart_driver.elf
+Finished building: default.size.stdout
+ 
+
+17:05:56 Build Finished. 0 errors, 0 warnings. (took 494ms)
+

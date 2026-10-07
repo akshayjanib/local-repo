@@ -1,8 +1,8 @@
 /*
  * w25q32.c
  *
- *  Created on: 06-Jul-2026
- *      Author: Charan M
+ *  Created on: 09-Jul-2026
+ *      Author: Akshay
  */
 
 #include "w25q32.h"

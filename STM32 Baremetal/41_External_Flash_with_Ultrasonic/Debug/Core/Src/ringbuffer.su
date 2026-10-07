@@ -1,0 +1,4 @@
+../Core/Src/ringbuffer.c:16:17:RecordAddress	16	static
+../Core/Src/ringbuffer.c:21:6:RingBuffer_Init	4	static
+../Core/Src/ringbuffer.c:27:6:RingBuffer_Save	32	static
+../Core/Src/ringbuffer.c:48:6:RingBuffer_PrintAll	24	static

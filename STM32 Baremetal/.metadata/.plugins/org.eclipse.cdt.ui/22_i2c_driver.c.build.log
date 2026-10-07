@@ -1,0 +1,22 @@
+14:44:12 **** Build of configuration Debug for project 22_i2c_driver.c ****
+make -j8 all 
+arm-none-eabi-gcc -mcpu=cortex-m4 -g3 -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Startup/startup_stm32l476rgtx.d" -MT"Startup/startup_stm32l476rgtx.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Startup/startup_stm32l476rgtx.o" "../Startup/startup_stm32l476rgtx.s"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32L4 -DSTM32 -DNUCLEO_L476RG -DSTM32L476RGTx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc "../Src/stm32l476xx_gpio_driver.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32L4 -DSTM32 -DNUCLEO_L476RG -DSTM32L476RGTx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/stm32l476xx_gpio_driver.d" -MT"Src/stm32l476xx_gpio_driver.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/stm32l476xx_gpio_driver.o"
+arm-none-eabi-gcc "../Src/stm32l476xx_i2c_driver.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32L4 -DSTM32 -DNUCLEO_L476RG -DSTM32L476RGTx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/stm32l476xx_i2c_driver.d" -MT"Src/stm32l476xx_i2c_driver.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/stm32l476xx_i2c_driver.o"
+arm-none-eabi-gcc "../Src/syscalls.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32L4 -DSTM32 -DNUCLEO_L476RG -DSTM32L476RGTx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/syscalls.d" -MT"Src/syscalls.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/syscalls.o"
+arm-none-eabi-gcc "../Src/sysmem.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32L4 -DSTM32 -DNUCLEO_L476RG -DSTM32L476RGTx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/sysmem.d" -MT"Src/sysmem.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/sysmem.o"
+arm-none-eabi-gcc -o "22_i2c_driver.c.elf" @"objects.list"   -mcpu=cortex-m4 -T"E:\Training at Bitsilica\STM32 Baremetal\22_i2c_driver.c\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="22_i2c_driver.c.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 22_i2c_driver.c.elf
+ 
+arm-none-eabi-size  22_i2c_driver.c.elf 
+arm-none-eabi-objdump -h -S 22_i2c_driver.c.elf  > "22_i2c_driver.c.list"
+   text	   data	    bss	    dec	    hex	filename
+   2612	      0	   1576	   4188	   105c	22_i2c_driver.c.elf
+Finished building: default.size.stdout
+ 
+Finished building: 22_i2c_driver.c.list
+ 
+
+14:44:16 Build Finished. 0 errors, 0 warnings. (took 4s.469ms)
+

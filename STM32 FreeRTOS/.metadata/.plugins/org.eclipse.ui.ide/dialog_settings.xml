@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="ExternalProjectImportWizard">
+		<item key="WizardProjectsImportPage.STORE_NESTED_PROJECTS" value="true"/>
+	</section>
+	<section name="SmartImportWizard">
+		<item key="SmartImportRootWizardPage.STORE_HIDE_ALREADY_OPEN" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_CLOSE_IMPORTED" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
+		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
+		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="E:\Training at Bitsilica\STM32 FreeRTOS\54_Mutex_FreeRTOS"/>
+			<item value="E:\Training at Bitsilica\STM32 FreeRTOS\53_Counting_Semaphore_FreeRTOS"/>
+			<item value="E:\Training at Bitsilica\STM32 FreeRTOS\52_Binary_Semaphore_FreeRTOS"/>
+			<item value="E:\Training at Bitsilica\STM32 FreeRTOS\51_Queue_Management_FreeRTOS"/>
+			<item value="E:\Training at Bitsilica\STM32 FreeRTOS\50_Idle_Task_Hook_FreeRTOS"/>
+			<item value="E:\Training at Bitsilica\STM32 FreeRTOS\49_Task_Priority_FreeRTOS"/>
+			<item value="E:\Training at Bitsilica\STM32 FreeRTOS\48_Task_NotificatonValue_FreeRTOS"/>
+			<item value="E:\Training at Bitsilica\STM32 FreeRTOS\47_Task_Delay_FreeRTOS"/>
+			<item value="E:\Training at Bitsilica\STM32 FreeRTOS\46_Task_Deletion_FreeRTOS"/>
+			<item value="E:\Training at Bitsilica\STM32 FreeRTOS\45_LedTask_UserButtionTask_Test_FreeRTOS"/>
+			<item value="E:\Training at Bitsilica\STM32 FreeRTOS\44_Simple_Tasks_Creation_FreeRTOS"/>
+			<item value="E:\Training at Bitsilica\STM32 FreeRTOS"/>
+			<item value="C:\Users\Charan M\BITSILICA\STM32\FreeRTOS\54_Mutex_FreeRTOS"/>
+			<item value="C:\Users\Charan M\BITSILICA\STM32\FreeRTOS\53_Counting_Semaphore_FreeRTOS"/>
+			<item value="C:\Users\Charan M\BITSILICA\STM32\FreeRTOS\52_Binary_Semaphore_FreeRTOS"/>
+			<item value="C:\Users\Charan M\BITSILICA\STM32\FreeRTOS\51_Queue_Management_FreeRTOS"/>
+			<item value="C:\Users\Charan M\BITSILICA\STM32\FreeRTOS\50_Idle_Task_Hook_FreeRTOS"/>
+			<item value="C:\Users\Charan M\BITSILICA\STM32\FreeRTOS\49_Task_Priority_FreeRTOS"/>
+			<item value="C:\Users\Charan M\BITSILICA\STM32\FreeRTOS\48_Task_NotificatonValue_FreeRTOS"/>
+			<item value="C:\Users\Charan M\BITSILICA\STM32\FreeRTOS\47_Task_Delay_FreeRTOS"/>
+			<item value="C:\Users\Charan M\BITSILICA\STM32\FreeRTOS\46_Task_Deletion_FreeRTOS"/>
+			<item value="C:\Users\Charan M\BITSILICA\STM32\FreeRTOS\45_LedTask_UserButtionTask_Test_FreeRTOS"/>
+			<item value="C:\Users\Charan M\BITSILICA\STM32\FreeRTOS\44_Simple_Tasks_Creation_FreeRTOS"/>
+		</list>
+		<section name="SmartImportWizard.dialogBounds">
+			<item key="DIALOG_X_ORIGIN" value="-2"/>
+			<item key="DIALOG_Y_ORIGIN" value="278"/>
+			<item key="DIALOG_WIDTH" value="1044"/>
+			<item key="DIALOG_HEIGHT" value="671"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+	<section name="CleanDialogSettings">
+		<item key="BUILD_NOW" value="true"/>
+		<item key="BUILD_ALL" value="true"/>
+		<item key="TOGGLE_SELECTED" value="false"/>
+		<item key="DIALOG_WIDTH" value="662"/>
+		<item key="DIALOG_HEIGHT" value="529"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+	</section>
+</section>

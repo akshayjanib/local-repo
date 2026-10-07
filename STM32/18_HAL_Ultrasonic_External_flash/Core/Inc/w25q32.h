@@ -1,8 +1,8 @@
 /*
  * w25q32.h
  *
- *  Created on: 08-Jul-2026
- *      Author: Charan M
+ *  Created on: 09-Jul-2026
+ *      Author: Akshay
  */
 
 #ifndef INC_W25Q32_H_

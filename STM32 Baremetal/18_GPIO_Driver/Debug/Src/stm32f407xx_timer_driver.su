@@ -1,0 +1,3 @@
+../Src/stm32f407xx_timer_driver.c:18:6:TIM2_Init_1MHz	4	static
+../Src/stm32f407xx_timer_driver.c:41:6:delay_us	24	static
+../Src/stm32f407xx_timer_driver.c:54:6:delay_ms	16	static

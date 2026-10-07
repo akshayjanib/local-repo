@@ -1,0 +1,8 @@
+../Core/Src/main.c:66:6:MyTask	1
+../Core/Src/main.c:76:6:vApplicationIdleHook	1
+../Core/Src/main.c:88:5:main	1
+../Core/Src/main.c:139:6:SystemClock_Config	4
+../Core/Src/main.c:189:13:MX_USART1_UART_Init	2
+../Core/Src/main.c:224:13:MX_GPIO_Init	1
+../Core/Src/main.c:272:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:290:6:Error_Handler	1

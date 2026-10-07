@@ -1,0 +1,25 @@
+17:29:01 **** Build of configuration Debug for project 21_spi_interrupt ****
+make -j8 all 
+arm-none-eabi-gcc -mcpu=cortex-m4 -g3 -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Startup/startup_stm32l476rgtx.d" -MT"Startup/startup_stm32l476rgtx.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Startup/startup_stm32l476rgtx.o" "../Startup/startup_stm32l476rgtx.s"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32L4 -DSTM32 -DNUCLEO_L476RG -DSTM32L476RGTx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc "../Src/stm32l476xx_gpio_driver.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32L4 -DSTM32 -DNUCLEO_L476RG -DSTM32L476RGTx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/stm32l476xx_gpio_driver.d" -MT"Src/stm32l476xx_gpio_driver.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/stm32l476xx_gpio_driver.o"
+arm-none-eabi-gcc "../Src/stm32l476xx_spi_driver.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32L4 -DSTM32 -DNUCLEO_L476RG -DSTM32L476RGTx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/stm32l476xx_spi_driver.d" -MT"Src/stm32l476xx_spi_driver.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/stm32l476xx_spi_driver.o"
+arm-none-eabi-gcc "../Src/syscalls.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32L4 -DSTM32 -DNUCLEO_L476RG -DSTM32L476RGTx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/syscalls.d" -MT"Src/syscalls.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/syscalls.o"
+arm-none-eabi-gcc "../Src/sysmem.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32L4 -DSTM32 -DNUCLEO_L476RG -DSTM32L476RGTx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/sysmem.d" -MT"Src/sysmem.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/sysmem.o"
+../Src/stm32l476xx_spi_driver.c:542:13: warning: 'spi_ovr_interrupt_handle' defined but not used [-Wunused-function]
+  542 | static void spi_ovr_interrupt_handle(SPI_Handle_t *pSPIHandle)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "21_spi_interrupt.elf" @"objects.list"   -mcpu=cortex-m4 -T"E:\Training at Bitsilica\STM32 Baremetal\21_spi_interrupt\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="21_spi_interrupt.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 21_spi_interrupt.elf
+ 
+arm-none-eabi-size  21_spi_interrupt.elf 
+arm-none-eabi-objdump -h -S 21_spi_interrupt.elf  > "21_spi_interrupt.list"
+   text	   data	    bss	    dec	    hex	filename
+   4068	      4	   1612	   5684	   1634	21_spi_interrupt.elf
+Finished building: default.size.stdout
+ 
+Finished building: 21_spi_interrupt.list
+ 
+
+17:29:05 Build Finished. 0 errors, 1 warnings. (took 4s.185ms)
+

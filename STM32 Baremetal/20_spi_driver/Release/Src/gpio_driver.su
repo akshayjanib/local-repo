@@ -1,0 +1,11 @@
+../Src/gpio_driver.c:10:6:GPIO_PClk_Control	0	static
+../Src/gpio_driver.c:84:6:GPIO_Init	48	static
+../Src/gpio_driver.c:193:6:GPIO_Deinit	0	static
+../Src/gpio_driver.c:229:9:GPIO_Read_InputPin	0	static
+../Src/gpio_driver.c:236:10:GPIO_Read_InputPort	0	static
+../Src/gpio_driver.c:243:6:GPIO_Write_OutputPin	0	static
+../Src/gpio_driver.c:255:6:GPIO_Write_OutputPort	0	static
+../Src/gpio_driver.c:260:6:GPIO_TogglePin	0	static
+../Src/gpio_driver.c:265:6:GPIO_IRQ_ITConfig	0	static
+../Src/gpio_driver.c:299:6:GPIO_IRQ_Priority_Config	0	static
+../Src/gpio_driver.c:304:6:GPIO_IRQHandling	0	static

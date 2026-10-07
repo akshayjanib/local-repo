@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;44_Simple_Tasks_Creation_FreeRTOS1&apos;" deleteContents="false" description="Delete resource &apos;44_Simple_Tasks_Creation_FreeRTOS1&apos;" element1="/44_Simple_Tasks_Creation_FreeRTOS1" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1789115799628"/>
+</session>
